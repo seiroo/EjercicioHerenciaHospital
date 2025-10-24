@@ -1,0 +1,65 @@
+
+# Compilación
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos temporales del sistema
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Salidas de compilación y dependencias
+/bin/
+/out/
+/build/
+/target/
+
+# Archivos de caché
+*.iml
+*.ipr
+*.iws
+/.idea/
+/.vscode/
+/.metadata/
+/rebel.xml
+
+# Configuración de IDEs
+nbproject/private/
+*.classpath
+*.project
+*.settings/
+.vscode/
+
+# Archivos generados del sistema operativo
+ehthumbs.db
+desktop.ini
+
+# Archivos de entorno
+.env
+*.env
+
+# Archivos de respaldo
+*.orig
+*.old
+*.backup
+
+# Archivos de ejecución
+*.log
+*.pid
+
+# Archivos ZIP o exportaciones locales
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Archivos creados por el usuario
+/test-output/
+/doc/
+/tmp/
+/dist/
